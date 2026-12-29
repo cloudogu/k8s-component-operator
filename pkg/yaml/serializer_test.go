@@ -26,8 +26,8 @@ func Test_serializer_Marshal(t *testing.T) {
 		wantErr assert.ErrorAssertionFunc
 	}{
 		{
-			name:    "should fail to marshal map with interface keys",
-			o:       map[interface{}]string{1: "banana", 2: "apple"},
+			name:    "should fail to marshal unsupported type",
+			o:       map[string]interface{}{"fruit": make(chan int)},
 			want:    "",
 			wantErr: assert.Error,
 		},

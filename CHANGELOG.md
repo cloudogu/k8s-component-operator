@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Security
+- [#127] Update Go to 1.27.5 to fix CVE-2026-111943
+- [#127] Update `golang.org/x/net` to v0.64.0 to fix CVE-2026-97044, CVE-2026-97032, CVE-2026-78663,
+  CVE-2026-78669, CVE-2026-78660 and CVE-2026-78659
 
 ## [v1.15.1] - 2026-09-28
 ### Fixed
