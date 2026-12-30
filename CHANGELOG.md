@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.15.2] - 2026-12-30
+### Security
+- [#127] Update Go to 1.27.5 to fix CVE-2026-111943
+- [#127] Update `golang.org/x/net` to v0.64.0 to fix CVE-2026-97044, CVE-2026-97032, CVE-2026-78663,
+  CVE-2026-78669, CVE-2026-78660 and CVE-2026-78659
+
 ## [v1.15.1] - 2026-09-28
 ### Fixed
 - [#123] If the Helm client can't delete resources during a rollback, the installation gets stuck 
