@@ -3,10 +3,10 @@ ARTIFACT_ID=k8s-component-operator
 VERSION=1.15.1
 ## Image URL to use all building/pushing image targets
 IMAGE=cloudogu/${ARTIFACT_ID}:${VERSION}
-GOTAG=1.26.8
+GOTAG=1.27.5
 MAKEFILES_VERSION=10.11.1
-LINT_VERSION=v2.13.2
-MOCKERY_VERSION=v2.53.7
+LINT_VERSION=v2.16.0
+MOCKERY_VERSION=v2.53.8
 
 ADDITIONAL_CLEAN=dist-clean
 
